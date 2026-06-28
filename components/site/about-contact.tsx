@@ -166,8 +166,8 @@ export function AboutContact() {
                 leadingVisual={MailIcon}
               >
                 E-Mail schreiben
+              </Button>
             </Stack>
-          </Stack>
         </div>
       </div>
     </section>
