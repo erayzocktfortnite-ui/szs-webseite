@@ -48,7 +48,7 @@ export function Hero() {
           <Stack direction="vertical" gap="normal">
             <div>
               <Label variant="accent" size="large">
-                Kfz-Gutachter · Alb-Donau-Kreis
+                Kfz-Gutachter · Region Süd
               </Label>
             </div>
             <Heading
