@@ -48,7 +48,7 @@ export function Hero() {
           <Stack direction="vertical" gap="normal">
             <div>
               <Label variant="accent" size="large">
-                Kfz-Gutachter · Alb-Donau-Kreis
+                Kfz-Gutachter · Region Süd
               </Label>
             </div>
             <Heading
@@ -112,15 +112,15 @@ export function Hero() {
           >
             <Stack direction="horizontal" gap="condensed" align="center">
               <ZapIcon size={16} />
-              <Text size="small">Schnelle Reaktionszeit</Text>
+              <Text size="small">Schnell</Text>
             </Stack>
             <Stack direction="horizontal" gap="condensed" align="center">
               <ShieldCheckIcon size={16} />
-              <Text size="small">Zuverlässig &amp; persönlich</Text>
+              <Text size="small">Professionell</Text>
             </Stack>
             <Stack direction="horizontal" gap="condensed" align="center">
               <ChecklistIcon size={16} />
-              <Text size="small">Strukturierte Arbeitsweise</Text>
+              <Text size="small">Zuverlässig</Text>
             </Stack>
           </Stack>
         </Stack>
