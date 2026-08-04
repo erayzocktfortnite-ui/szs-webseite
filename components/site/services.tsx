@@ -47,19 +47,27 @@ export function Services() {
   return (
     <section
       id="leistungen"
-      style={{ maxWidth: 1080, margin: '0 auto', padding: '80px 24px' }}
+      style={{
+        maxWidth: '1280px',
+        margin: '0 auto',
+        padding: '80px 24px',
+        backgroundColor: '#F8FAFC',
+      }}
     >
       <Stack direction="vertical" gap="spacious">
         <Stack direction="vertical" gap="condensed">
           <Heading
             as="h2"
-            style={{ fontSize: 'clamp(1.75rem, 3vw, 2.5rem)' }}
+            style={{
+              fontSize: 'clamp(1.75rem, 3vw, 2.5rem)',
+              color: '#0F172A',
+            }}
           >
             Unsere Leistungen
           </Heading>
           <Text
             size="large"
-            style={{ color: 'var(--fgColor-muted)', maxWidth: 620 }}
+            style={{ color: '#475569', maxWidth: 620 }}
           >
             Als mobiler Service sind wir im Raum Ulm und in der gesamten Region
             Süd für Sie im Einsatz — damit Ihr Schaden von Anfang an
@@ -80,12 +88,21 @@ export function Services() {
               style={{
                 padding: 24,
                 borderRadius: 12,
-                border:
-                  'var(--borderWidth-thin) solid var(--borderColor-default)',
-                backgroundColor: 'var(--bgColor-muted)',
+                border: '1px solid #E2E8F0',
+                backgroundColor: '#FFFFFF',
                 display: 'flex',
                 flexDirection: 'column',
                 gap: 12,
+                transition: 'all 0.2s ease',
+                cursor: 'pointer',
+              }}
+              onMouseEnter={(e) => {
+                e.currentTarget.style.boxShadow = '0 4px 12px rgba(0,0,0,0.08)'
+                e.currentTarget.style.transform = 'translateY(-2px)'
+              }}
+              onMouseLeave={(e) => {
+                e.currentTarget.style.boxShadow = 'none'
+                e.currentTarget.style.transform = 'translateY(0)'
               }}
             >
               <div
@@ -96,16 +113,16 @@ export function Services() {
                   width: 44,
                   height: 44,
                   borderRadius: 10,
-                  backgroundColor: 'var(--bgColor-accent-muted)',
-                  color: 'var(--fgColor-accent)',
+                  backgroundColor: '#E0E7FF',
+                  color: '#003D82',
                 }}
               >
                 <IconCmp size={22} />
               </div>
-              <Heading as="h3" style={{ fontSize: '1.125rem' }}>
+              <Heading as="h3" style={{ fontSize: '1.125rem', color: '#0F172A' }}>
                 {title}
               </Heading>
-              <Text style={{ color: 'var(--fgColor-muted)', lineHeight: 1.6 }}>
+              <Text style={{ color: '#475569', lineHeight: 1.6 }}>
                 {description}
               </Text>
             </div>

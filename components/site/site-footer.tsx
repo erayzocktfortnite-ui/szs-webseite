@@ -29,13 +29,13 @@ export function SiteFooter() {
   return (
     <footer
       style={{
-        borderTop: 'var(--borderWidth-thin) solid var(--borderColor-default)',
-        backgroundColor: 'var(--bgColor-default)',
+        borderTop: '1px solid #E2E8F0',
+        backgroundColor: '#FFFFFF',
       }}
     >
       <div
         style={{
-          maxWidth: 1200,
+          maxWidth: '1280px',
           margin: '0 auto',
           padding: '56px 24px 32px',
         }}
@@ -55,11 +55,12 @@ export function SiteFooter() {
                 letterSpacing: '0.06em',
                 textTransform: 'uppercase',
                 fontSize: 18,
+                color: '#0F172A',
               }}
             >
               SZS Schadenzentrum Süd
             </Text>
-            <Text size="small" style={{ color: 'var(--fgColor-muted)', lineHeight: 1.6 }}>
+            <Text size="small" style={{ color: '#475569', lineHeight: 1.6 }}>
               Ihr kompetenter Gutachter für Ulm, Neu-Ulm und die gesamte Region
               Süd. Professionelle Schadenaufnahme und Schadenmanagement für
               Privat- und Geschäftskunden.
@@ -74,6 +75,7 @@ export function SiteFooter() {
                 letterSpacing: '0.06em',
                 textTransform: 'uppercase',
                 fontSize: 14,
+                color: '#0F172A',
               }}
             >
               Kontakt
@@ -83,8 +85,8 @@ export function SiteFooter() {
                 const Icon = item.icon
                 const content = (
                   <Stack direction="horizontal" gap="condensed" align="center">
-                    <Icon size={16} fill="var(--fgColor-accent)" />
-                    <Text size="small" style={{ color: 'var(--fgColor-muted)' }}>
+                    <Icon size={16} className="text-blue-700" />
+                    <Text size="small" style={{ color: '#475569' }}>
                       {item.label}
                     </Text>
                   </Stack>
@@ -113,6 +115,7 @@ export function SiteFooter() {
                 letterSpacing: '0.06em',
                 textTransform: 'uppercase',
                 fontSize: 14,
+                color: '#0F172A',
               }}
             >
               Schnelllinks
@@ -126,7 +129,7 @@ export function SiteFooter() {
                   muted
                   style={{ textDecoration: 'none' }}
                 >
-                  <Text size="small" style={{ color: 'var(--fgColor-muted)' }}>
+                  <Text size="small" style={{ color: '#475569' }}>
                     {link.label}
                   </Text>
                 </PrimerLink>
@@ -139,11 +142,11 @@ export function SiteFooter() {
           style={{
             marginTop: 40,
             paddingTop: 24,
-            borderTop: 'var(--borderWidth-thin) solid var(--borderColor-muted)',
+            borderTop: '1px solid #E2E8F0',
             textAlign: 'center',
           }}
         >
-          <Text size="small" style={{ color: 'var(--fgColor-muted)' }}>
+          <Text size="small" style={{ color: '#64748B' }}>
             © {new Date().getFullYear()} SZS Schadenzentrum Süd. Alle Rechte
             vorbehalten. · Inhaber: Yasar Kemal Gökdemir
           </Text>

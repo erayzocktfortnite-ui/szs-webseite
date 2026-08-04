@@ -1,9 +1,7 @@
 'use client'
 
-import Image from 'next/image'
-import { Button } from '@primer/react'
-import { DeviceMobileIcon } from '@primer/octicons-react'
-import { bluePrimaryStyle } from './styles'
+import { Button, Stack, Text, Box } from '@primer/react'
+import { DeviceMobileIcon, AlertIcon } from '@primer/octicons-react'
 
 export function SiteHeader() {
   return (
@@ -11,64 +9,91 @@ export function SiteHeader() {
       style={{
         position: 'sticky',
         top: 0,
-        zIndex: 10,
-        borderBottom:
-          'var(--borderWidth-thin) solid var(--borderColor-default)',
-        // solid black so the logo's black backdrop blends seamlessly
-        backgroundColor: 'rgb(0, 0, 0)',
+        zIndex: 50,
+        backgroundColor: '#FFFFFF',
+        borderBottom: '1px solid #E2E8F0',
       }}
     >
-      <div
-        style={{
-          maxWidth: 1080,
-          margin: '0 auto',
-          padding: '8px 24px',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: 16,
-        }}
-      >
-        <a
-          href="#top"
-          aria-label="SZS Schadenzentrum Süd — zur Startseite"
+      <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '1rem 1.5rem' }}>
+        <Stack
+          direction="horizontal"
+          justify="space-between"
+          align="center"
+          gap="spacious"
+          sx={{ flexWrap: 'wrap' }}
+        >
+          {/* Logo Section - Left */}
+          <Stack direction="horizontal" align="center" gap="normal">
+            <Text as="div" sx={{ fontSize: '18px', fontWeight: 'bold', color: '#0F172A' }}>
+              SZS Schadenzentrum Süd
+            </Text>
+            <Text
+              as="div"
+              sx={{
+                fontSize: '11px',
+                color: '#475569',
+                paddingX: '12px',
+                paddingY: '6px',
+                border: '1px solid #E2E8F0',
+                borderRadius: '4px',
+              }}
+            >
+              Partner: DGD
+            </Text>
+          </Stack>
+
+          {/* CTAs - Right */}
+          <Stack direction="horizontal" align="center" gap="normal">
+            {/* 24/7 Emergency Badge */}
+            <div
+              style={{
+                display: 'flex',
+                alignItems: 'center',
+                gap: '8px',
+                paddingLeft: '16px',
+                paddingRight: '16px',
+                paddingTop: '8px',
+                paddingBottom: '8px',
+                backgroundColor: '#FEE2E2',
+                border: '1px solid #FECACA',
+                borderRadius: '8px',
+              }}
+            >
+              <AlertIcon size={18} className="text-red-600" />
+              <Text sx={{ fontSize: '14px', fontWeight: '600', color: '#7F1D1D' }}>
+                24/7 Notfall
+              </Text>
+            </div>
+
+            {/* Call Button */}
+            <Button
+              as="a"
+              href="tel:+4917663242234"
+              variant="primary"
+              size="large"
+              leadingVisual={DeviceMobileIcon}
+              style={{
+                backgroundColor: '#003D82',
+                color: 'white',
+                borderColor: '#003D82',
+              }}
+            >
+              0176 63242234
+            </Button>
+          </Stack>
+        </Stack>
+
+        {/* Region info */}
+        <div
           style={{
-            display: 'flex',
-            alignItems: 'center',
-            textDecoration: 'none',
+            marginTop: '12px',
+            fontSize: '12px',
+            color: '#64748B',
+            textAlign: 'center',
           }}
         >
-          <div
-            style={{
-              position: 'relative',
-              height: 64,
-              width: 150,
-            }}
-          >
-            <Image
-              src="/szs-logo-mark.png"
-              alt="SZS Schadenzentrum Süd Logo"
-              fill
-              priority
-              sizes="150px"
-              style={{
-                objectFit: 'contain',
-                // black logo background blends away on the dark header
-                mixBlendMode: 'screen',
-              }}
-            />
-          </div>
-        </a>
-
-        <Button
-          as="a"
-          href="tel:+4917663242234"
-          variant="primary"
-          leadingVisual={DeviceMobileIcon}
-          style={bluePrimaryStyle}
-        >
-          Jetzt anrufen
-        </Button>
+          Region: Ulm • Neu-Ulm • Süddeutschland
+        </div>
       </div>
     </header>
   )
