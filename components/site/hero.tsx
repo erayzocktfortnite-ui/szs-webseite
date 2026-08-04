@@ -40,9 +40,9 @@ export function Hero() {
           pointerEvents: 'none',
         }}
       />
-      <div style={{ position: 'relative', maxWidth: '1280px', margin: '0 auto', padding: '64px 24px' }}>
-        {/* Main Hero Content Grid */}
-        <div style={{ display: 'grid', gap: 48, gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', alignItems: 'center' }}>
+      <div style={{ position: 'relative', maxWidth: '1280px', margin: '0 auto', padding: '40px 16px', overflow: 'hidden' }}>
+        {/* Main Hero Content Grid - Stack on mobile */}
+        <div style={{ display: 'grid', gap: 32, gridTemplateColumns: 'minmax(0, 1fr)', alignItems: 'center' }} className="md:grid-cols-2 md:gap-12 lg:gap-16 lg:p-0">
           {/* Left Column: Text & CTAs */}
           <Stack direction="vertical" gap="spacious">
             <Stack direction="vertical" gap="normal">
@@ -52,13 +52,15 @@ export function Hero() {
               <Heading
                 as="h1"
                 style={{
-                  fontSize: 'clamp(2.25rem, 5vw, 3.5rem)',
-                  lineHeight: 1.1,
-                  letterSpacing: '-0.02em',
+                  fontSize: 'clamp(1.75rem, 4vw, 3.5rem)',
+                  lineHeight: 1.2,
+                  letterSpacing: '-0.01em',
                   color: '#0F172A',
+                  wordWrap: 'break-word',
+                  overflowWrap: 'break-word',
                 }}
               >
-                <>Unfall gehabt?<br />Nicht warten. Jetzt handeln!</>
+                <>Unfall gehabt?<br />Nicht warten.<br />Jetzt handeln!</>
               </Heading>
               <Text
                 size="large"

@@ -50,9 +50,11 @@ export function Services() {
       style={{
         maxWidth: '1280px',
         margin: '0 auto',
-        padding: '80px 24px',
+        padding: '40px 16px',
         backgroundColor: '#F8FAFC',
+        width: '100%',
       }}
+      className="sm:p-12 md:p-20"
     >
       <Stack direction="vertical" gap="spacious">
         <Stack direction="vertical" gap="condensed">

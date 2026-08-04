@@ -51,11 +51,13 @@ export function AboutContact() {
         style={{
           maxWidth: '1280px',
           margin: '0 auto',
-          padding: '80px 24px',
+          padding: '40px 16px',
           display: 'grid',
-          gridTemplateColumns: '1fr 1fr',
-          gap: '48px',
+          gridTemplateColumns: '1fr',
+          gap: '32px',
+          width: '100%',
         }}
+        className="sm:p-12 md:grid-cols-2 md:gap-12 lg:p-20"
       >
         <Stack direction="vertical" gap="normal">
           <Heading as="h2" style={{ fontSize: '24px', marginBottom: '8px', color: '#0F172A' }}>

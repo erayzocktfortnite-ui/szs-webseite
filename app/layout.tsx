@@ -15,13 +15,12 @@ export default function RootLayout({
 }) {
   return (
     <html
-      lang="en"
-      data-color-mode="dark"
-      data-light-theme="light"
-      data-dark-theme="dark"
+      lang="de"
+      data-color-mode="light"
       suppressHydrationWarning
+      style={{ overflow: 'hidden' }}
     >
-      <body suppressHydrationWarning>
+      <body suppressHydrationWarning style={{ overflow: 'auto', width: '100%' }}>
         <Providers>{children}</Providers>
       </body>
     </html>

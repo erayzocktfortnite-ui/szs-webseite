@@ -48,7 +48,7 @@ export function ImageCarousel({ images, autoplayInterval = 4000 }: CarouselProps
   }
 
   return (
-    <div className="relative w-full max-w-3xl mx-auto rounded-3xl overflow-hidden shadow-xl border border-slate-200">
+    <div className="relative w-full max-w-sm sm:max-w-xl md:max-w-3xl mx-auto rounded-2xl sm:rounded-3xl overflow-hidden shadow-lg sm:shadow-xl border border-slate-200">
       {/* Progress bars (Instagram story style) */}
       <div className="absolute top-0 left-0 right-0 z-10 flex gap-1 p-2 bg-gradient-to-b from-black/30 to-transparent">
         {images.map((_, idx) => (

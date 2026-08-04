@@ -36,15 +36,18 @@ export function SiteFooter() {
         style={{
           maxWidth: '1280px',
           margin: '0 auto',
-          padding: '56px 24px 32px',
+          padding: '32px 16px',
+          width: '100%',
         }}
+        className="sm:p-12 md:p-14"
       >
         <div
           style={{
             display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
-            gap: 40,
+            gridTemplateColumns: '1fr',
+            gap: 24,
           }}
+          className="sm:grid-cols-2 md:grid-cols-3 md:gap-10"
         >
           {/* Spalte 1: Über */}
           <Stack direction="vertical" gap="condensed">
