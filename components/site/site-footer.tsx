@@ -21,8 +21,7 @@ const contactItems = [
   { icon: DeviceMobileIcon, label: '0176 632 422 34', href: 'tel:+4917663242234' },
   { icon: MailIcon, label: 'info@sz-sued.de', href: 'mailto:info@sz-sued.de' },
   { icon: LocationIcon, label: 'Region Ulm / Neu-Ulm / Süd' },
-  { icon: ClockIcon, label: 'Mo – Fr: 07:00 – 19:00 Uhr' },
-  { icon: ClockIcon, label: 'Sa: 08:00 – 17:00 Uhr' },
+  { icon: ClockIcon, label: 'Öffnungszeiten: 24/7 Notfall-Service — Rund um die Uhr erreichbar' },
 ]
 
 export function SiteFooter() {

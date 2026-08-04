@@ -51,7 +51,7 @@ export function Hero() {
               </Label>
               <Heading
                 as="h1"
-                sx={{
+                style={{
                   fontSize: 'clamp(2.25rem, 5vw, 3.5rem)',
                   lineHeight: 1.1,
                   letterSpacing: '-0.02em',
@@ -62,8 +62,8 @@ export function Hero() {
               </Heading>
               <Text
                 size="large"
-                sx={{
-                  color: '#475569',
+                style={{
+                  color: '#0F172A',
                   maxWidth: 580,
                   lineHeight: 1.6,
                 }}
