@@ -1,51 +1,50 @@
-"use client";
+'use client'
 
-import React, { useState, useEffect } from "react";
-import { 
-  PhoneCall, 
-  ShieldCheck, 
-  Clock, 
-  MapPin, 
-  CheckCircle, 
-  Car, 
-  FileText, 
-  Scale, 
-  ChevronRight, 
+import React, { useState, useEffect } from 'react'
+import {
+  PhoneCall,
+  ShieldCheck,
+  Clock,
+  MapPin,
+  CheckCircle,
+  Car,
+  FileText,
+  Scale,
+  ChevronRight,
   Award,
-  ArrowRight
-} from "lucide-react";
+  ArrowRight,
+} from 'lucide-react'
 
 export default function Page() {
   const slides = [
     {
-      title: "Präzise Schadensaufnahme vor Ort",
-      desc: "Unsere Gutachter sind innerhalb kürzester Zeit bei Ihnen in Ulm, Neu-Ulm & Umgebung.",
-      img: "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&q=80&w=1200"
+      title: 'Präzise Schadensaufnahme vor Ort',
+      desc: 'Unsere Gutachter sind innerhalb kürzester Zeit bei Ihnen in Ulm, Neu-Ulm & Umgebung.',
+      img: 'https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&q=80&w=1200',
     },
     {
-      title: "100% Unabhängig & Objektiv",
-      desc: "Wir vertreten ausschließlich Ihre Interessen gegenüber der gegnerischen Versicherung.",
-      img: "https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&q=80&w=1200"
+      title: '100% Unabhängig & Objektiv',
+      desc: 'Wir vertreten ausschließlich Ihre Interessen gegenüber der gegnerischen Versicherung.',
+      img: 'https://images.unsplash.com/photo-1617814076367-b759c7d7e738?auto=format&fit=crop&q=80&w=1200',
     },
     {
-      title: "Lückenlose Beweissicherung",
-      desc: "Gerichtsfeste Gutachten für die vollständige Regulierung Ihres Schadens.",
-      img: "https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=1200"
-    }
-  ];
+      title: 'Lückenlose Beweissicherung',
+      desc: 'Gerichtsfeste Gutachten für die vollständige Regulierung Ihres Schadens.',
+      img: 'https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&q=80&w=1200',
+    },
+  ]
 
-  const [activeSlide, setActiveSlide] = useState(0);
+  const [activeSlide, setActiveSlide] = useState(0)
 
   useEffect(() => {
     const timer = setInterval(() => {
-      setActiveSlide((prev) => (prev + 1) % slides.length);
-    }, 5000);
-    return () => clearInterval(timer);
-  }, [slides.length]);
+      setActiveSlide((prev) => (prev + 1) % slides.length)
+    }, 5000)
+    return () => clearInterval(timer)
+  }, [slides.length])
 
   return (
     <div className="min-h-screen bg-slate-100 text-slate-800 font-sans antialiased selection:bg-blue-600 selection:text-white">
-      
       {/* TOP ANNOUNCEMENT BAR */}
       <div className="bg-slate-900 text-slate-300 text-xs sm:text-sm py-2 px-4 border-b border-slate-800">
         <div className="max-w-7xl mx-auto flex justify-between items-center">
@@ -55,8 +54,12 @@ export default function Page() {
             <span>Direkte Hilfe ohne Wartezeit</span>
           </div>
           <div className="hidden md:flex items-center gap-6 text-slate-400">
-            <span className="flex items-center gap-1.5"><MapPin className="w-3.5 h-3.5 text-blue-400" /> Region Ulm & Neu-Ulm</span>
-            <span className="flex items-center gap-1.5"><Award className="w-3.5 h-3.5 text-blue-400" /> DGD Partner</span>
+            <span className="flex items-center gap-1.5">
+              <MapPin className="w-3.5 h-3.5 text-blue-400" /> Region Ulm & Neu-Ulm
+            </span>
+            <span className="flex items-center gap-1.5">
+              <Award className="w-3.5 h-3.5 text-blue-400" /> DGD Partner
+            </span>
           </div>
         </div>
       </div>
@@ -64,7 +67,6 @@ export default function Page() {
       {/* HEADER */}
       <header className="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-          
           {/* Brand Logo */}
           <div className="flex items-center gap-4">
             <div className="flex flex-col">
@@ -75,7 +77,7 @@ export default function Page() {
                 Schadenzentrum Süd
               </span>
             </div>
-            
+
             <div className="h-7 w-[1px] bg-slate-200"></div>
 
             <div className="flex items-center gap-1.5 bg-slate-100 border border-slate-200/60 px-2.5 py-1 rounded-md text-xs font-semibold text-slate-600">
@@ -100,7 +102,6 @@ export default function Page() {
         <section className="relative bg-white pt-8 pb-16 lg:pt-16 lg:pb-24 border-b border-slate-200/80 overflow-hidden">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
             <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-              
               {/* Text Left */}
               <div className="lg:col-span-7 space-y-6">
                 <div className="inline-flex items-center gap-2 bg-blue-50 border border-blue-100 px-3.5 py-1.5 rounded-full text-xs font-bold text-blue-700 tracking-wide">
@@ -177,14 +178,13 @@ export default function Page() {
                         key={i}
                         onClick={() => setActiveSlide(i)}
                         className={`h-1.5 rounded-full transition-all duration-300 ${
-                          i === activeSlide ? "w-8 bg-blue-500" : "w-2 bg-slate-700"
+                          i === activeSlide ? 'w-8 bg-blue-500' : 'w-2 bg-slate-700'
                         }`}
                       />
                     ))}
                   </div>
                 </div>
               </div>
-
             </div>
           </div>
         </section>
@@ -237,11 +237,11 @@ export default function Page() {
         <section id="kontakt" className="py-20 bg-white border-t border-slate-200">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className="bg-slate-900 rounded-3xl p-8 lg:p-12 text-white grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-              
               <div className="lg:col-span-7 space-y-6">
                 <span className="text-blue-400 font-bold text-xs uppercase tracking-widest">Schnellkontakt</span>
                 <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
-                  Wir helfen sofort. <br />Nehmen Sie Kontakt mit uns auf.
+                  Wir helfen sofort. <br />
+                  Nehmen Sie Kontakt mit uns auf.
                 </h2>
                 <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
                   Nach einem Unfall steht Ihnen unser Expertenteam rund um die Uhr zur Verfügung. Rufen Sie direkt an oder hinterlassen Sie eine Nachricht für einen kostenlosen Rückruf.
@@ -277,19 +277,33 @@ export default function Page() {
 
                 <form className="space-y-4" onSubmit={(e) => e.preventDefault()}>
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Name</label>
-                    <input type="text" className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-600 outline-none transition-all" placeholder="Max Mustermann" />
+                    <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">
+                      Name
+                    </label>
+                    <input
+                      type="text"
+                      className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-600 outline-none transition-all"
+                      placeholder="Max Mustermann"
+                    />
                   </div>
                   <div>
-                    <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">Telefonnummer</label>
-                    <input type="tel" className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-600 outline-none transition-all" placeholder="0176 12345678" />
+                    <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1">
+                      Telefonnummer
+                    </label>
+                    <input
+                      type="tel"
+                      className="w-full bg-slate-50 border border-slate-200 rounded-xl p-3 text-sm focus:ring-2 focus:ring-blue-600 outline-none transition-all"
+                      placeholder="0176 12345678"
+                    />
                   </div>
-                  <button type="submit" className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3.5 rounded-xl shadow-lg shadow-blue-600/30 transition-all text-sm">
+                  <button
+                    type="submit"
+                    className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3.5 rounded-xl shadow-lg shadow-blue-600/30 transition-all text-sm"
+                  >
                     Jetzt Rückruf senden
                   </button>
                 </form>
               </div>
-
             </div>
           </div>
         </section>
@@ -305,7 +319,9 @@ export default function Page() {
 
           <div className="flex items-center gap-2 bg-slate-900 px-4 py-2 rounded-full border border-slate-800 text-xs text-slate-300">
             <Clock className="w-4 h-4 text-emerald-400 shrink-0" />
-            <span><strong>24/7 Notfall-Service:</strong> Rund um die Uhr erreichbar nach Verkehrsunfällen</span>
+            <span>
+              <strong>24/7 Notfall-Service:</strong> Rund um die Uhr erreichbar nach Verkehrsunfällen
+            </span>
           </div>
 
           <div className="text-xs text-slate-600">
@@ -313,7 +329,6 @@ export default function Page() {
           </div>
         </div>
       </footer>
-
     </div>
-  );
+  )
 }
