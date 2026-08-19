@@ -29,7 +29,6 @@ export function Hero() {
         borderBottom: '1px solid #E2E8F0',
       }}
     >
-      {/* subtle light blue glow */}
       <div
         aria-hidden
         style={{
@@ -40,10 +39,24 @@ export function Hero() {
           pointerEvents: 'none',
         }}
       />
-      <div style={{ position: 'relative', maxWidth: '1280px', margin: '0 auto', padding: '40px 16px', overflow: 'hidden' }}>
-        {/* Main Hero Content Grid - Stack on mobile */}
-        <div style={{ display: 'grid', gap: 32, gridTemplateColumns: 'minmax(0, 1fr)', alignItems: 'center' }} className="md:grid-cols-2 md:gap-12 lg:gap-16 lg:p-0">
-          {/* Left Column: Text & CTAs */}
+      <div
+        style={{
+          position: 'relative',
+          maxWidth: '1280px',
+          margin: '0 auto',
+          padding: '40px 16px',
+          overflow: 'hidden',
+        }}
+      >
+        <div
+          style={{
+            display: 'grid',
+            gap: 32,
+            gridTemplateColumns: 'minmax(0, 1fr)',
+            alignItems: 'center',
+          }}
+          className="md:grid-cols-2 md:gap-12 lg:gap-16 lg:p-0"
+        >
           <Stack direction="vertical" gap="spacious">
             <Stack direction="vertical" gap="normal">
               <Label variant="accent" size="large" sx={{ color: '#003D82' }}>
@@ -60,15 +73,15 @@ export function Hero() {
                   overflowWrap: 'break-word',
                 }}
               >
-                <>Unfall gehabt?<br />Nicht warten.<br />Jetzt handeln!</>
+                Unfall gehabt?
+                <br />
+                Nicht warten.
+                <br />
+                Jetzt handeln!
               </Heading>
               <Text
                 size="large"
-                style={{
-                  color: '#0F172A',
-                  maxWidth: 580,
-                  lineHeight: 1.6,
-                }}
+                style={{ color: '#0F172A', maxWidth: 580, lineHeight: 1.6 }}
               >
                 Als unverschuldeter Unfallteilnehmer müssen Sie nicht auf die Versicherung warten! SZS Schadenzentrum Süd kümmert sich um die professionelle Schadenaufnahme, Fotodokumentation und das Kfz-Schadenmanagement.
               </Text>
@@ -116,8 +129,7 @@ export function Hero() {
             </Stack>
           </Stack>
 
-          {/* Right Column: Image Carousel */}
-          <div style={{ display: 'flex', justifyContent: 'center' }}>
+          <div style={{ display: 'flex', justifyContent: 'center', minWidth: 0 }}>
             <ImageCarousel images={damageImages} autoplayInterval={4000} />
           </div>
         </div>
