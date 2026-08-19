@@ -9,18 +9,14 @@ export default function Page() {
   return (
     <>
       <SiteHeader />
-      <main>
-        <Hero />
-        <Reveal>
-          <Services />
-        </Reveal>
-        <Reveal>
-          <AboutContact />
-        </Reveal>
-      </main>
+      <Hero />
       <Reveal>
-        <SiteFooter />
+        <Services />
       </Reveal>
+      <Reveal>
+        <AboutContact />
+      </Reveal>
+      <SiteFooter />
     </>
   )
 }
